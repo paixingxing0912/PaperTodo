@@ -369,6 +369,7 @@ Enable **Capsule mode** and **Edge capsule mode** in "Settings → General" to c
 With **Enable hover preview** turned on in "Settings → General", hover over a docked capsule to view and interact with a card without opening the full paper:
 
 - **Todo preview**: Check or uncheck tasks and click dedicated linked-paper or file buttons directly. Click the card background to open the full paper.
+- **In Progress**: The capsule shows the title and task count. Hover to see tasks and their sources. Check a task to complete it on the original paper, or hover over its row and click the minus sign to remove it from the list.
 - **Note preview**: Follows the note's Markdown rendering and previews up to **6,000 characters**. Open the full paper for longer notes; the preview limit never truncates the note itself.
 - **Continuous browsing**: Move across adjacent capsules to switch cards smoothly. **Enable pointer-intent prediction** and **Intent sensitivity** reduce accidental switches; leaving the browse area retracts the card.
 - **Downward expansion**: "Settings → General → Prefer downward expansion while browsing" is off by default. When enabled and there is enough space below, the card stays near the pointer and expands downward; when off, it prioritizes the upper space freed by the previous card.
@@ -555,7 +556,11 @@ Re-enabling a plugin already recognized by PaperTodo resumes it according to its
 
 #### Sample Plugins and Codex CLI Bridge
 
-Runnable examples in `plugins/` include a native clock, Pomodoro timer, review archive, Web clock, **Webhook event forwarding**, and **Codex CLI Bridge**. Copy only the plugins you need.
+Runnable examples in `plugins/` include a native clock, Pomodoro timer, review archive, Web clock, In Progress, **Webhook event forwarding**, and **Codex CLI Bridge**. Copy only the plugins you need.
+
+**In Progress.** Install and enable `sample.in-progress.web`. Right-click a new blank note and choose **Body type → In Progress**. Default titles such as Note1 change to In Progress on first use. You can rename the paper. Click **Start** beside a task to add it. Click the filled bookmark with a minus sign to remove it.
+
+Drag ≡ on the full paper to reorder tasks without changing their original order. Hover over a row and click the minus sign to remove it. Checking a task completes it on the original paper, then the row is crossed out and fades away. Completed and deleted tasks leave the list automatically.
 
 **Focus timer.** Before starting or while paused, use **−** and **+** beside the countdown to adjust the duration. Hold either button to repeat the adjustment and release it to stop. The remaining time resets to the new duration. Hover over **ⓘ** beside the total at the top right for details on today’s count, the daily goal, all-time totals and linked to-dos. Finishing a focus session marks the linked to-do as done by default. Breaks and skipped sessions leave it unchanged. You can turn off automatic completion in the plugin settings.
 

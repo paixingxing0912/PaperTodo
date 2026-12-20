@@ -49,6 +49,11 @@ try {
     }
 
     Write-Host '
+    === Check In Progress sample behavior ==='
+    dotnet run --project ./tests/InProgressChecks/InProgressChecks.csproj -c Release
+    if ($LASTEXITCODE -ne 0) { throw "In Progress sample behavior check failed: $LASTEXITCODE" }
+
+    Write-Host '
     === Check Web settings action behavior ==='
     node ./tests/PaperTodo.ProtocolPolicyChecks/BottomBarSampleChecks.cjs
     if ($LASTEXITCODE -ne 0) { throw "Bottom bar sample behavior check failed: $LASTEXITCODE" }
